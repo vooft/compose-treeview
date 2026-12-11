@@ -12,7 +12,9 @@ plugins {
 kotlin {
     android {
         namespace = "io.github.vooft.compose.treeview.sample.shared"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) { minorApiLevel = 1 }
+        }
         minSdk = 23
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_11)
