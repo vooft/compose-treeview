@@ -10,7 +10,7 @@ android {
     }
     defaultConfig {
         applicationId = "io.github.vooft.compose.treeview.sample"
-        minSdk = 23
+        minSdk = 24
     }
     packaging {
         resources {
