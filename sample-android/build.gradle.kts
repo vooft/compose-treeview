@@ -5,10 +5,12 @@ plugins {
 
 android {
     namespace = "io.github.vooft.compose.treeview.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     defaultConfig {
         applicationId = "io.github.vooft.compose.treeview.sample"
-        minSdk = 23
+        minSdk = 24
     }
     packaging {
         resources {

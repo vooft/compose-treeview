@@ -11,7 +11,9 @@ version = System.getenv("TAG") ?: "1.0-SNAPSHOT"
 
 kotlin {
     android {
-        compileSdk = 37
+        compileSdk {
+            version = release(37) { minorApiLevel = 1 }
+        }
         minSdk = 21
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_11)

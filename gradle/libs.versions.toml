@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-compose = "1.12.2"
+compose = "1.13.0"
 
 [libraries]
 gradle-plugin-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
